@@ -1,0 +1,13 @@
+project_id = "gajbaxfwwtruxatxtpop"
+
+[functions.delete-user]
+verify_jwt = false
+
+[functions.vonage-session]
+verify_jwt = true
+
+[functions.send-appointment-email]
+verify_jwt = false
+
+[functions.check-appointment-reminders]
+verify_jwt = false
